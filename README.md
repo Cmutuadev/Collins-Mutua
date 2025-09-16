@@ -10,5 +10,3 @@ This project recreates the 2024/2025 academic year school timetable using HTML a
 - The timetable uses semantic HTML elements (`<thead>`, `<tbody>`) to separate header and content sections.
 - Break and lunch periods are visually distinguished with background colors and bold text for easy identification.
 - The timetable preview image (`timetable_preview.png`) includes descriptive alt text to assist users relying on screen readers.
-
-## File Structure

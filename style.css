@@ -2,7 +2,7 @@ body {
   font-family: Arial, sans-serif;
   display: flex;
   justify-content: center;
-  padding: 20px;
+  padding: 40px;
   background-color: #f9f9f9;
 }
 
@@ -13,7 +13,7 @@ main {
 
 h1 {
   text-align: center;
-  margin-bottom: 20px;
+  margin-bottom: 50px;
 }
 
 table {
@@ -25,7 +25,7 @@ table {
 
 th, td {
   border: 1px solid #333;
-  padding: 8px;
+  padding: 5px;
   text-align: center;
   vertical-align: middle;
   word-wrap: break-word;

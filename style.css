@@ -13,11 +13,11 @@ main {
 
 h1 {
   text-align: center;
-  margin-bottom: 50px;
+  margin-bottom: 40px;
 }
 
 table {
-  width: 100%;
+  width: 170%;
   border-collapse: collapse;
   margin: 0 auto;
   table-layout: fixed;
@@ -25,7 +25,7 @@ table {
 
 th, td {
   border: 1px solid #333;
-  padding: 5px;
+  padding: 7px;
   text-align: center;
   vertical-align: middle;
   word-wrap: break-word;
